@@ -1,0 +1,738 @@
+{
+  "test": {
+    "dates": "23–25 October 2026",
+    "tester": "Bardo Lindqvist",
+    "deposit_per_casino": "0.1 BNB",
+    "network": "BNB Smart Chain (BEP-20)",
+    "tested_from": "Ireland",
+    "bnb_usd_rate": {
+      "usd": 738.75,
+      "date": "23 October 2026",
+      "source": "CoinGecko"
+    },
+    "times": "local time in Ireland, to the minute, as written down during the test",
+    "cashier_details_checked": "25 October 2026, against the cashier screens"
+  },
+  "weights": {
+    "BEP-20 Handling": 20,
+    "Payout Clock": 20,
+    "Floors & Fees": 15,
+    "Rules & Papers": 15,
+    "Bonus Reality": 10,
+    "Lobby & Book": 10,
+    "Desk & Brakes": 10
+  },
+  "formula": "stars = 0.20 BEP-20 Handling + 0.20 Payout Clock + 0.15 Floors & Fees + 0.15 Rules & Papers + 0.10 Bonus Reality + 0.10 Lobby & Book + 0.10 Desk & Brakes, rounded to two decimals",
+  "casinos": [
+    {
+      "place": 1,
+      "casino": "Winna",
+      "stars": 8.44,
+      "review": "https://bnb-casinos.net/#bnb-winna",
+      "deposit": {
+        "date": "23 October 2026",
+        "sent_at": "20:31",
+        "credited_after_min": 2,
+        "balance_shown_in": "BNB",
+        "credited_as": "0.1 BNB"
+      },
+      "cashier": {
+        "bnb_network_label": "BNB Smart Chain (BEP20)",
+        "confirmations": "12",
+        "min_deposit": "$5",
+        "min_cashout": "0.0136 BNB (about $10)",
+        "casino_fee_on_cashout": "none, network fee 0.000021 BNB shown",
+        "stablecoins_on_bep20": "USDT, USDC"
+      },
+      "payout": {
+        "requested_at": "21:16",
+        "approved_at": "21:20",
+        "on_bscscan_at": "21:20",
+        "total_min": 4,
+        "casino_wait_min": 4,
+        "requested": "0.0978 BNB",
+        "received": "0.0978 BNB",
+        "documents_asked": "none, a verify-to-raise-limits banner after the payout"
+      },
+      "support": {
+        "question": "Do BNB withdrawals go out on BEP-20, and what is the minimum?",
+        "human_after_min": 4,
+        "answer_correct": "yes",
+        "answer": "BNB goes out on BEP20. The minimum is 10 USD worth, which right now is about 0.0136 BNB."
+      },
+      "account_brakes": {
+        "deposit_limit": "none in the account, only a page of advice",
+        "time_out_and_self_exclusion": "yourself, 24-hour cooldown, can’t be undone"
+      },
+      "scores": {
+        "BEP-20 Handling": {
+          "score": 9.25,
+          "reason": "BNB on BEP-20 both ways, the balance never leaves BNB, stables on BEP-20, and the network fee shows as a figure before you confirm"
+        },
+        "Payout Clock": {
+          "score": 9.5,
+          "reason": "4 minutes from button to wallet, the transfer went out the same minute it was approved, quickest of the ten"
+        },
+        "Floors & Fees": {
+          "score": 8.75,
+          "reason": "$5 in, 0.0136 BNB out, no casino fee and the gas figure printed up front. Minus the line about a charge on repeat cash-outs"
+        },
+        "Rules & Papers": {
+          "score": 7,
+          "reason": "No documents asked and the licensee is in the Tobique register, but no licence number on the site and self-exclusion is irreversible"
+        },
+        "Bonus Reality": {
+          "score": 8,
+          "reason": "No welcome match, but rakeback drops every 7 minutes with no playthrough and paid out during the test"
+        },
+        "Lobby & Book": {
+          "score": 8,
+          "reason": "About 5,000 games, live, sportsbook, esports and 15 originals. English only"
+        },
+        "Desk & Brakes": {
+          "score": 7.25,
+          "reason": "Best chat answer of the test and 4 minutes to a human, but no deposit-limit field anywhere in the account"
+        }
+      }
+    },
+    {
+      "place": 2,
+      "casino": "Jack",
+      "stars": 8.29,
+      "review": "https://bnb-casinos.net/#bnb-jack",
+      "deposit": {
+        "date": "23 October 2026",
+        "sent_at": "19:08",
+        "credited_after_min": 2,
+        "balance_shown_in": "BNB",
+        "credited_as": "0.1 BNB"
+      },
+      "cashier": {
+        "bnb_network_label": "no label, “BSC” in a tooltip",
+        "confirmations": "not shown",
+        "min_deposit": "not shown",
+        "min_cashout": "0.015 BNB",
+        "casino_fee_on_cashout": "none, gas paid by the casino",
+        "stablecoins_on_bep20": "USDT, USDC"
+      },
+      "payout": {
+        "requested_at": "20:11",
+        "approved_at": "20:22",
+        "on_bscscan_at": "20:23",
+        "total_min": 12,
+        "casino_wait_min": 11,
+        "requested": "0.0971 BNB",
+        "received": "0.0971 BNB",
+        "documents_asked": "none"
+      },
+      "support": {
+        "question": "Do BNB withdrawals go out on BEP-20, and what is the minimum?",
+        "human_after_min": 9,
+        "answer_correct": "yes",
+        "answer": "BNB is on BSC (BEP-20) only. Min withdrawal 0.02 BNB, max 90 BNB per payout."
+      },
+      "account_brakes": {
+        "deposit_limit": "through support",
+        "time_out_and_self_exclusion": "through support, chat or email"
+      },
+      "scores": {
+        "BEP-20 Handling": {
+          "score": 8.75,
+          "reason": "BNB native on BSC, balance stays in BNB, USDT and USDC both have a BSC Chain line. The deposit window names the chain only in a tooltip"
+        },
+        "Payout Clock": {
+          "score": 8,
+          "reason": "12 minutes from button to wallet, eleven of them on the casino’s side"
+        },
+        "Floors & Fees": {
+          "score": 8.75,
+          "reason": "Cash-out from 0.015 BNB, zero casino fee, and the casino paid the gas"
+        },
+        "Rules & Papers": {
+          "score": 8,
+          "reason": "Footer licence matches the register, no documents asked. The UK is blocked but missing from the terms"
+        },
+        "Bonus Reality": {
+          "score": 8.25,
+          "reason": "Rakeback lands at once with nothing to wager, but the boost lasts 72 hours and a dead offer still sits on one coin page"
+        },
+        "Lobby & Book": {
+          "score": 8.75,
+          "reason": "10,000 games, live, sportsbook, esports and 22 originals"
+        },
+        "Desk & Brakes": {
+          "score": 7.25,
+          "reason": "A human after 9 minutes with the right chain, but limits and self-exclusion both run through support"
+        }
+      }
+    },
+    {
+      "place": 3,
+      "casino": "BitStarz",
+      "stars": 8.26,
+      "review": "https://bnb-casinos.net/#bnb-bitstarz",
+      "deposit": {
+        "date": "23 October 2026",
+        "sent_at": "21:40",
+        "credited_after_min": 3,
+        "balance_shown_in": "USD",
+        "credited_as": "0.1 BNB"
+      },
+      "cashier": {
+        "bnb_network_label": "BNB Smart Chain (BEP20)",
+        "confirmations": "not shown",
+        "min_deposit": "$20 (0.027 BNB on the test)",
+        "min_cashout": "$50",
+        "casino_fee_on_cashout": "0.00, gas paid by the casino",
+        "stablecoins_on_bep20": "none"
+      },
+      "payout": {
+        "requested_at": "22:46",
+        "approved_at": "22:52",
+        "on_bscscan_at": "22:53",
+        "total_min": 7,
+        "casino_wait_min": 6,
+        "requested": "0.0969 BNB",
+        "received": "0.0969 BNB",
+        "documents_asked": "none, an email link to confirm the request"
+      },
+      "support": {
+        "question": "Do BNB withdrawals go out on BEP-20, and what is the minimum?",
+        "human_after_min": 1,
+        "answer_correct": "yes",
+        "answer": "Hi! BNB withdrawals go out on BEP20, Binance Smart Chain. The minimum is 0.01 BNB."
+      },
+      "account_brakes": {
+        "deposit_limit": "yourself, daily, weekly and monthly",
+        "time_out_and_self_exclusion": "yourself, same section of the profile"
+      },
+      "scores": {
+        "BEP-20 Handling": {
+          "score": 7.75,
+          "reason": "Network spelled out in full and BNB listed as its own cash-out method, but neither USDT nor USDC on BEP-20"
+        },
+        "Payout Clock": {
+          "score": 9.25,
+          "reason": "7 minutes from button to wallet, six of them the casino’s"
+        },
+        "Floors & Fees": {
+          "score": 8.25,
+          "reason": "0% fee and gas paid by the casino, but $20 to get in and a $50 cash-out floor in the cashier, the highest exit floor here"
+        },
+        "Rules & Papers": {
+          "score": 8.5,
+          "reason": "Footer licence number opens the certificate, countries listed in the terms, no documents asked"
+        },
+        "Bonus Reality": {
+          "score": 7.5,
+          "reason": "40x at a $5 max bet on slots is doable and the match has no win cap, but 7 days is tight"
+        },
+        "Lobby & Book": {
+          "score": 7,
+          "reason": "7,000-odd games, a strong live floor and 18 originals, but no sportsbook or esports"
+        },
+        "Desk & Brakes": {
+          "score": 9,
+          "reason": "Operator in 1 minute with no bot, chain named straight away, limits and self-exclusion all in the profile"
+        }
+      }
+    },
+    {
+      "place": 4,
+      "casino": "mBit",
+      "stars": 7.85,
+      "review": "https://bnb-casinos.net/#bnb-mbit",
+      "deposit": {
+        "date": "24 October 2026",
+        "sent_at": "14:48",
+        "credited_after_min": 2,
+        "balance_shown_in": "BNB",
+        "credited_as": "0.1 BNB"
+      },
+      "cashier": {
+        "bnb_network_label": "no label at all",
+        "confirmations": "not shown",
+        "min_deposit": "0.01 BNB",
+        "min_cashout": "0.02 BNB",
+        "casino_fee_on_cashout": "0%, gas 0.000025 BNB off the amount",
+        "stablecoins_on_bep20": "none"
+      },
+      "payout": {
+        "requested_at": "15:57",
+        "approved_at": "16:06",
+        "on_bscscan_at": "16:08",
+        "total_min": 11,
+        "casino_wait_min": 9,
+        "requested": "0.095 BNB",
+        "received": "0.095 BNB less gas",
+        "documents_asked": "none, a security check ran inside those minutes"
+      },
+      "support": {
+        "question": "Do BNB withdrawals go out on BEP-20, and what is the minimum?",
+        "human_after_min": 9,
+        "answer_correct": "yes",
+        "answer": "Yes — BEP20 / Binance Smart Chain. The minimum withdrawal for BNB is 0.02 BNB."
+      },
+      "account_brakes": {
+        "deposit_limit": "yourself, daily, weekly and monthly",
+        "time_out_and_self_exclusion": "yourself, cooling-off from 24 hours, self-exclusion 6 or 12 months"
+      },
+      "scores": {
+        "BEP-20 Handling": {
+          "score": 7.5,
+          "reason": "BNB native on BSC both ways and the balance stays in BNB, but no USDT or USDC on BEP-20 and no network label on the deposit screen"
+        },
+        "Payout Clock": {
+          "score": 8.75,
+          "reason": "11 minutes from button to wallet, nine of them the casino’s"
+        },
+        "Floors & Fees": {
+          "score": 8.5,
+          "reason": "0.01 in, 0.02 out, 0% casino fee, only gas came off the amount"
+        },
+        "Rules & Papers": {
+          "score": 7.5,
+          "reason": "No documents asked and a licence number in the footer, but the domain’s link to the certificate isn’t shown on the site"
+        },
+        "Bonus Reality": {
+          "score": 7,
+          "reason": "40x in 7 days at a 25 USDT max bet, slots only, with a 30 USDT minimum under the bonus. Doable, but a narrow window"
+        },
+        "Lobby & Book": {
+          "score": 6.5,
+          "reason": "Over 10,000 slots and a strong live floor, but no sportsbook and no esports"
+        },
+        "Desk & Brakes": {
+          "score": 8.5,
+          "reason": "Accurate answer after 9 minutes, and deposit limits, loss limits, cooling-off and self-exclusion all set from the profile"
+        }
+      }
+    },
+    {
+      "place": 5,
+      "casino": "Bets.io",
+      "stars": 7.35,
+      "review": "https://bnb-casinos.net/#bnb-betsio",
+      "deposit": {
+        "date": "24 October 2026",
+        "sent_at": "11:14",
+        "credited_after_min": 3,
+        "balance_shown_in": "BNB",
+        "credited_as": "0.1 BNB"
+      },
+      "cashier": {
+        "bnb_network_label": "BEP20 on Binance Smart Chain",
+        "confirmations": "not shown",
+        "min_deposit": "0.01 BNB",
+        "min_cashout": "0.05 BNB",
+        "casino_fee_on_cashout": "0 BNB, gas 0.00003 BNB off the amount",
+        "stablecoins_on_bep20": "USDT"
+      },
+      "payout": {
+        "requested_at": "12:31",
+        "approved_at": "12:53",
+        "on_bscscan_at": "12:56",
+        "total_min": 25,
+        "casino_wait_min": 22,
+        "requested": "0.0878 BNB",
+        "received": "0.0878 BNB",
+        "documents_asked": "none"
+      },
+      "support": {
+        "question": "Do BNB withdrawals go out on BEP-20, and what is the minimum?",
+        "human_after_min": 6,
+        "answer_correct": "yes",
+        "answer": "BNB withdrawals are sent via BEP-20. Minimum 0.05 BNB."
+      },
+      "account_brakes": {
+        "deposit_limit": "through support, by email",
+        "time_out_and_self_exclusion": "yourself, 24 hours to a year"
+      },
+      "scores": {
+        "BEP-20 Handling": {
+          "score": 8.5,
+          "reason": "BNB (BEP-20) labelled plainly, balance stays in BNB, no memo, USDT on BEP-20. No USDC on BEP-20"
+        },
+        "Payout Clock": {
+          "score": 7,
+          "reason": "25 minutes in all, 22 of them on Processing"
+        },
+        "Floors & Fees": {
+          "score": 6.75,
+          "reason": "Zero casino fee and 0.01 BNB to deposit, but 0.05 BNB to cash out plus a mandatory 3x turnover, the hardest pair in the test"
+        },
+        "Rules & Papers": {
+          "score": 6.25,
+          "reason": "No documents asked, but the footer licence number isn’t confirmed by the regulator’s checker"
+        },
+        "Bonus Reality": {
+          "score": 6.5,
+          "reason": "40x, 1 day to activate, seven to clear, 2 USDT max bet and a 5x cash-out cap, with different headlines around the site"
+        },
+        "Lobby & Book": {
+          "score": 8.75,
+          "reason": "Over 10,000 games, live, sportsbook, esports and seven languages. No originals, no provably fair"
+        },
+        "Desk & Brakes": {
+          "score": 7.75,
+          "reason": "Human in 6 minutes with the right figures, self-exclusion in the account, deposit limit only through support"
+        }
+      }
+    },
+    {
+      "place": 6,
+      "casino": "Vave",
+      "stars": 7.29,
+      "review": "https://bnb-casinos.net/#bnb-vave",
+      "deposit": {
+        "date": "24 October 2026",
+        "sent_at": "16:35",
+        "credited_after_min": 3,
+        "balance_shown_in": "BNB",
+        "credited_as": "0.1 BNB"
+      },
+      "cashier": {
+        "bnb_network_label": "Binance Coin (BEP20)",
+        "confirmations": "not shown",
+        "min_deposit": "about 0.0068 BNB",
+        "min_cashout": "0.0202 BNB",
+        "casino_fee_on_cashout": "none, network fee not shown (0.00003 BNB by subtraction)",
+        "stablecoins_on_bep20": "USDT, USDC"
+      },
+      "payout": {
+        "requested_at": "17:52",
+        "approved_at": "18:12",
+        "on_bscscan_at": "18:13",
+        "total_min": 21,
+        "casino_wait_min": 20,
+        "requested": "0.0963 BNB",
+        "received": "0.0963 BNB",
+        "documents_asked": "none, Verification tab reads Not required"
+      },
+      "support": {
+        "question": "Do BNB withdrawals go out on BEP-20, and what is the minimum?",
+        "human_after_min": 6,
+        "answer_correct": "partly",
+        "answer": "Yes, BNB withdrawals are processed on the BEP20 network. The minimum withdrawal amount is 15 USDT equivalent."
+      },
+      "account_brakes": {
+        "deposit_limit": "through support, by email",
+        "time_out_and_self_exclusion": "through support"
+      },
+      "scores": {
+        "BEP-20 Handling": {
+          "score": 8,
+          "reason": "BNB on BEP-20 with the network labelled, a separate balance per coin, USDT and USDC on BEP-20. No opBNB line"
+        },
+        "Payout Clock": {
+          "score": 7,
+          "reason": "21 minutes in all, 20 of them a bare Pending"
+        },
+        "Floors & Fees": {
+          "score": 7.75,
+          "reason": "Zero casino fee and low floors, but the network fee isn’t shown anywhere"
+        },
+        "Rules & Papers": {
+          "score": 6.5,
+          "reason": "No documents asked and countries listed in the terms, but no licence number anywhere on the site"
+        },
+        "Bonus Reality": {
+          "score": 6.5,
+          "reason": "50x on the bonus in 30 days, slots only, and a 10,000 USDT win cap that guts a match that size"
+        },
+        "Lobby & Book": {
+          "score": 8.75,
+          "reason": "Huge lobby, live, sportsbook, esports and its own originals, no complaints on a phone"
+        },
+        "Desk & Brakes": {
+          "score": 6.25,
+          "reason": "Human in 6 minutes but the minimum came in the wrong currency, and limits or a time-out need an email to support"
+        }
+      }
+    },
+    {
+      "place": 7,
+      "casino": "Cybet",
+      "stars": 7.26,
+      "review": "https://bnb-casinos.net/#bnb-cybet",
+      "deposit": {
+        "date": "24 October 2026",
+        "sent_at": "13:06",
+        "credited_after_min": 2,
+        "balance_shown_in": "USD display",
+        "credited_as": "$73.11 at 731.10"
+      },
+      "cashier": {
+        "bnb_network_label": "BSC-BNBSmartChain(BEP20)",
+        "confirmations": "not shown",
+        "min_deposit": "$1",
+        "min_cashout": "$10",
+        "casino_fee_on_cashout": "$0.00",
+        "stablecoins_on_bep20": "USDT, USDC"
+      },
+      "payout": {
+        "requested_at": "14:12",
+        "approved_at": "14:26",
+        "on_bscscan_at": "14:28",
+        "total_min": 16,
+        "casino_wait_min": 14,
+        "requested": "$70.42, 0.0943 BNB at 746.40",
+        "received": "0.0943 BNB",
+        "documents_asked": "none"
+      },
+      "support": {
+        "question": "Do BNB withdrawals go out on BEP-20, and what is the minimum?",
+        "human_after_min": 12,
+        "answer_correct": "partly",
+        "answer": "BEP20 only, we do not support other BNB networks. Minimum withdrawal is 10 USD."
+      },
+      "account_brakes": {
+        "deposit_limit": "yourself, loss or turnover caps on the Responsible Gaming page",
+        "time_out_and_self_exclusion": "yourself, 24-hour cooldown, up to permanent"
+      },
+      "scores": {
+        "BEP-20 Handling": {
+          "score": 6.5,
+          "reason": "Network labelled without ambiguity and stables on BEP-20, but the forms think in dollars: the withdrawal takes a dollar amount and converts at the casino’s rate"
+        },
+        "Payout Clock": {
+          "score": 7.75,
+          "reason": "16 minutes in all, 14 of them on Processing"
+        },
+        "Floors & Fees": {
+          "score": 7,
+          "reason": "Fee: $0.00 printed and honoured, but two rates ate 2.1% of the amount"
+        },
+        "Rules & Papers": {
+          "score": 8.25,
+          "reason": "Licence number checks out on the validator, banned countries listed, no documents asked"
+        },
+        "Bonus Reality": {
+          "score": 6.75,
+          "reason": "40x on deposit plus bonus in 14 days on slots is doable, but the cash-out cap differs between two pages"
+        },
+        "Lobby & Book": {
+          "score": 8.5,
+          "reason": "Around 5,500 games, live, a Betby sportsbook, 19 esports titles and originals"
+        },
+        "Desk & Brakes": {
+          "score": 6,
+          "reason": "12 minutes for half an answer, and the limits live on a separate page rather than in the profile"
+        }
+      }
+    },
+    {
+      "place": 8,
+      "casino": "Rainbet",
+      "stars": 7.25,
+      "review": "https://bnb-casinos.net/#bnb-rainbet",
+      "deposit": {
+        "date": "24 October 2026",
+        "sent_at": "09:47",
+        "credited_after_min": 2,
+        "balance_shown_in": "USD",
+        "credited_as": "$73.23 at 732.30"
+      },
+      "cashier": {
+        "bnb_network_label": "“BNB”, coin line says BNB Smart Chain",
+        "confirmations": "10",
+        "min_deposit": "$10",
+        "min_cashout": "$15",
+        "casino_fee_on_cashout": "none, gas paid by the casino",
+        "stablecoins_on_bep20": "USDT, USDC"
+      },
+      "payout": {
+        "requested_at": "10:52",
+        "approved_at": "10:59",
+        "on_bscscan_at": "11:00",
+        "total_min": 8,
+        "casino_wait_min": 7,
+        "requested": "$70.95, 0.0952 BNB at 745.20",
+        "received": "0.0952 BNB",
+        "documents_asked": "none"
+      },
+      "support": {
+        "question": "Do BNB withdrawals go out on BEP-20, and what is the minimum?",
+        "human_after_min": 2,
+        "answer_correct": "yes",
+        "answer": "We send BNB over BNB Smart Chain. Minimum withdrawal is $15."
+      },
+      "account_brakes": {
+        "deposit_limit": "not in the account, only a link to the responsible gambling page",
+        "time_out_and_self_exclusion": "not in the account settings"
+      },
+      "scores": {
+        "BEP-20 Handling": {
+          "score": 6,
+          "reason": "Chain named and stables on BEP-20, but the coin isn’t held at all, only a dollar balance"
+        },
+        "Payout Clock": {
+          "score": 8.75,
+          "reason": "8 minutes in all, seven of them the casino’s"
+        },
+        "Floors & Fees": {
+          "score": 7,
+          "reason": "No casino fee and gas covered, but dollar floors and 1.8% spread on the loop"
+        },
+        "Rules & Papers": {
+          "score": 7,
+          "reason": "No documents asked for crypto, but the help centre contradicts itself on verification levels for fiat methods"
+        },
+        "Bonus Reality": {
+          "score": 6.25,
+          "reason": "40x on deposit plus bonus is survivable, but a 1% max bet and disabled high-RTP games make clearing it a chore"
+        },
+        "Lobby & Book": {
+          "score": 8.25,
+          "reason": "7,000–8,000 games, live, sportsbook, esports, 16 originals. No app"
+        },
+        "Desk & Brakes": {
+          "score": 7.5,
+          "reason": "2 minutes to a human and an exact answer, but the account settings hold no brakes, only a link to the responsible gambling page"
+        }
+      }
+    },
+    {
+      "place": 9,
+      "casino": "Qzino",
+      "stars": 7.24,
+      "review": "https://bnb-casinos.net/#bnb-qzino",
+      "deposit": {
+        "date": "24–25 October 2026",
+        "sent_at": "23:18",
+        "credited_after_min": 3,
+        "balance_shown_in": "BNB",
+        "credited_as": "0.1 BNB"
+      },
+      "cashier": {
+        "bnb_network_label": "BSC, locked, “BSC only”",
+        "confirmations": "not shown",
+        "min_deposit": "0.005 BNB",
+        "min_cashout": "0.01 BNB",
+        "casino_fee_on_cashout": "0.00 BNB, gas 0.00003 BNB off the amount",
+        "stablecoins_on_bep20": "not shown"
+      },
+      "payout": {
+        "requested_at": "00:05",
+        "approved_at": "00:21",
+        "on_bscscan_at": "00:23",
+        "total_min": 18,
+        "casino_wait_min": 16,
+        "requested": "0.0952 BNB",
+        "received": "0.0952 BNB",
+        "documents_asked": "none"
+      },
+      "support": {
+        "question": "Do BNB withdrawals go out on BEP-20, and what is the minimum?",
+        "human_after_min": 13,
+        "answer_correct": "partly",
+        "answer": "Minimum withdrawal for BNB is 0.01 BNB. We use BNB Chain."
+      },
+      "account_brakes": {
+        "deposit_limit": "through support",
+        "time_out_and_self_exclusion": "through support"
+      },
+      "scores": {
+        "BEP-20 Handling": {
+          "score": 8,
+          "reason": "BNB on BSC both ways, balance stays in BNB, network labelled and locked on the form. Stablecoin networks aren’t named anywhere"
+        },
+        "Payout Clock": {
+          "score": 7.75,
+          "reason": "18 minutes in all, 16 of them the casino’s"
+        },
+        "Floors & Fees": {
+          "score": 8.75,
+          "reason": "0.005 in, 0.01 out, processing fee printed as 0.00 BNB and honoured, only gas came off"
+        },
+        "Rules & Papers": {
+          "score": 6,
+          "reason": "No documents asked, but no licence number, incomplete bonus terms and a no-KYC claim the terms contradict"
+        },
+        "Bonus Reality": {
+          "score": 6,
+          "reason": "Cashback and Q-Rake pay in real money, but the headline offer never states its rollover"
+        },
+        "Lobby & Book": {
+          "score": 6.5,
+          "reason": "About 3,000 slots, live and a sportsbook, no esports, smallest lobby here"
+        },
+        "Desk & Brakes": {
+          "score": 6.25,
+          "reason": "Human after 13 minutes with a vague answer on the network, and limits or self-exclusion aren’t in the account"
+        }
+      }
+    },
+    {
+      "place": 10,
+      "casino": "Thunderpick",
+      "stars": 7.04,
+      "review": "https://bnb-casinos.net/#bnb-thunderpick",
+      "deposit": {
+        "date": "24 October 2026",
+        "sent_at": "19:02",
+        "credited_after_min": 5,
+        "balance_shown_in": "EUR",
+        "credited_as": "€65.81 at 658.10"
+      },
+      "cashier": {
+        "bnb_network_label": "BNB Smart Chain, in text under the address",
+        "confirmations": "25",
+        "min_deposit": "0.011 BNB",
+        "min_cashout": "€10 (Ireland), $11.2 (Canada)",
+        "casino_fee_on_cashout": "none, gas 0.00002 BNB off the amount",
+        "stablecoins_on_bep20": "USDT"
+      },
+      "payout": {
+        "requested_at": "20:20",
+        "approved_at": "20:54",
+        "on_bscscan_at": "20:57",
+        "total_min": 37,
+        "casino_wait_min": 34,
+        "requested": "€63.18, 0.0936 BNB at 674.80",
+        "received": "0.0936 BNB",
+        "documents_asked": "none, profile reads “not required at your current level”"
+      },
+      "support": {
+        "question": "Do BNB withdrawals go out on BEP-20, and what is the minimum?",
+        "human_after_min": 16,
+        "answer_correct": "partly",
+        "answer": "The minimum withdrawal is 10 EUR. We support BNB, the network is shown on the deposit page."
+      },
+      "account_brakes": {
+        "deposit_limit": "yourself, daily and monthly",
+        "time_out_and_self_exclusion": "yourself, time-out and self-exclusion"
+      },
+      "scores": {
+        "BEP-20 Handling": {
+          "score": 6.25,
+          "reason": "BNB native on BSC and USDT on BEP-20, but no network selector, no USDC on BEP-20, and the balance turns into euros"
+        },
+        "Payout Clock": {
+          "score": 7,
+          "reason": "37 minutes in all, 34 of them the casino’s, longest in the test but short of an hour"
+        },
+        "Floors & Fees": {
+          "score": 7,
+          "reason": "No casino fee and a €10 floor, but the loop through euros cost 2.5%"
+        },
+        "Rules & Papers": {
+          "score": 7.25,
+          "reason": "No documents at test size and a licence number in the footer, but New Zealand is blocked by a pop-up the terms don’t mention"
+        },
+        "Bonus Reality": {
+          "score": 7,
+          "reason": "40x on deposit plus bonus over 30 days at a €5 max bet is doable, but banner and cashier quote different sums"
+        },
+        "Lobby & Book": {
+          "score": 8.75,
+          "reason": "The best esports book in the test, plus sportsbook, live and originals"
+        },
+        "Desk & Brakes": {
+          "score": 6.75,
+          "reason": "16 minutes to a human and an evasive answer on the network, but deposit limits and self-exclusion in the account"
+        }
+      }
+    }
+  ]
+}
