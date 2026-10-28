@@ -4,7 +4,6 @@
     "tester": "Bardo Lindqvist",
     "deposit_per_casino": "0.1 BNB",
     "network": "BNB Smart Chain (BEP-20)",
-    "tested_from": "Ireland",
     "bnb_usd_rate": {
       "usd": 738.75,
       "date": "23 October 2026",
