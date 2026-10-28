@@ -23,7 +23,7 @@ I spent eight years in payments QA keeping two records of every payment and look
 | 7 | Cybet | 7.26 | 16 min | 14 min | BNB, dollar display |
 | 8 | Rainbet | 7.25 | 8 min | 7 min | USD |
 | 9 | Qzino | 7.24 | 18 min | 16 min | BNB |
-| 10 | Thunderpick | 7.04 | 37 min | 34 min | EUR (Ireland) |
+| 10 | Thunderpick | 7.04 | 37 min | 34 min | EUR or USD by country |
 
 Payout time runs from pressing Withdraw to the transfer showing on BscScan. Almost all of it is the casino's own queue: BNB Smart Chain itself finalises a transfer in a couple of seconds.
 
@@ -43,7 +43,7 @@ A casino needs 7.00 or more to be listed. The full method is on [How I Test](htt
 
 ## Notes on the data
 
-- Times are my local time in Ireland, to the minute, as I wrote them down. A zero-minute chain step means the transfer was final inside the same minute.
+- Times are my local time, to the minute, as I wrote them down. A zero-minute chain step means the transfer was final inside the same minute.
 - BNB amounts are rounded to four decimals, network fees below 0.0001 BNB are given as they were.
 - Dollar figures use 1 BNB = $738.75, the CoinGecko close for 23 October 2026.
 - Network labels, floors and account brakes were checked against the cashier screens on 25 October 2026. Where the support chat said something else, the cashier wins and the review says so.

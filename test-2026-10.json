@@ -9,7 +9,7 @@
       "date": "23 October 2026",
       "source": "CoinGecko"
     },
-    "times": "local time in Ireland, to the minute, as written down during the test",
+    "times": "my local time, to the minute, as written down during the test",
     "cashier_details_checked": "25 October 2026, against the cashier screens"
   },
   "weights": {
@@ -678,7 +678,7 @@
         "bnb_network_label": "BNB Smart Chain, in text under the address",
         "confirmations": "25",
         "min_deposit": "0.011 BNB",
-        "min_cashout": "€10 (Ireland), $11.2 (Canada)",
+        "min_cashout": "€10 on a euro balance, $11.2 on a dollar one",
         "casino_fee_on_cashout": "none, gas 0.00002 BNB off the amount",
         "stablecoins_on_bep20": "USDT"
       },
